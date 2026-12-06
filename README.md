@@ -1,0 +1,6 @@
+"# Portal de Recursos Digitais - ISCED-Huíla" 
+"" 
+"## Elementos do grupo" 
+"- Chaquira Caunda (Estudante A)" 
+"- Rosalina Wanda (Estudante B)" 
+"- Ericson Daniel (Estudante C)" 
