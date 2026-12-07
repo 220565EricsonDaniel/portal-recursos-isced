@@ -1,0 +1,8 @@
+{
+  "curso": "Licenciatura em Informática Educativa",
+  "instituicao": "ISCED-Huíla",
+  "disciplinas": [
+    { "codigo": "INF601", "nome": "Programação VI", "semestre": 2 },
+    { "codigo": "INF602", "nome": "Engenharia de Software", "semestre": 2 }
+  ]
+}
