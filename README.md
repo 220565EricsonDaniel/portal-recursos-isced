@@ -1,4 +1,4 @@
-"# Portal de Recursos Digitais - ISCED-Huíla" 
+# Portal Académico Oficial - ISCED-Huíla
 "" 
 "## Elementos do grupo" 
 "- Chaquira Caunda (Estudante A)" 

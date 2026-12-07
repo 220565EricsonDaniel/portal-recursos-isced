@@ -1,1 +1,5 @@
--e "*.tmp\n*.log\n.DS_Store\nThumbs.db" 
+-e "
+*.tmp\n
+*.log\n
+.DS_Store\n
+Thumbs.db" 
