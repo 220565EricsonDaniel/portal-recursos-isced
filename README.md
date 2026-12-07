@@ -1,4 +1,4 @@
-"# Portal de Recursos Digitais - ISCED-Huíla" 
+# Repositório de Informática Educativa - Lubango
 "" 
 "## Elementos do grupo" 
 "- Chaquira Caunda (Estudante A)" 
