@@ -1,0 +1,16 @@
+{
+  "numero_mecanografico": 2026108,
+  "nome": "Carlos Alberto Muekalia",
+  "curso": "Licenciatura em Informática Educativa",
+  "ativo": true,
+  "media_atual": 15.8,
+  "observacoes_especiais": null,
+  "contacto": {
+    "email": "carlos.muekalia@isced-huila.ed.ao",
+    "municipio": "Lubango"
+  },
+  "disciplinas_inscritas": [
+    { "codigo": "INF601", "nome": "Programação VI", "semestre": 2 },
+    { "codigo": "INF602", "nome": "Software Educativo", "semestre": 2 }
+  ]
+}
